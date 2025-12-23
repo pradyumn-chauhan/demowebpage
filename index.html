@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TorqueTales – Car & Automotive Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0e0e0e;
+      color: #ffffff;
+    }
+    header {
+      background: #111;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    nav a {
+      color: #ddd;
+      margin-left: 16px;
+      text-decoration: none;
+    }
+    .hero {
+      padding: 60px 24px;
+      background: linear-gradient(135deg, #1a1a1a, #000);
+    }
+    .hero h2 {
+      font-size: 36px;
+      max-width: 700px;
+    }
+    .hero p {
+      max-width: 600px;
+      color: #bbb;
+    }
+    .btn {
+      padding: 12px 18px;
+      background: #4da3ff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 16px;
+    }
+    section {
+      padding: 40px 24px;
+    }
+    footer {
+      background: #111;
+      padding: 16px;
+      text-align: center;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>TorqueTales</h1>
+  <nav>
+    <a href="#">Reviews</a>
+    <a href="#">DIY</a>
+    <a href="#">News</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Your daily dose of cars, reviews & real-world ownership</h2>
+  <p>
+    Honest car reviews, maintenance guides, EV insights, and road-trip stories.
+    Have a question? Chat with us anytime.
+  </p>
+
+  <!-- Chat button -->
+  <button class="btn" onclick="openChat()">💬 Chat with us</button>
+</section>
+
+<section>
+  <h3>Latest Posts</h3>
+  <ul>
+    <li>2026 SUV Comparison – Comfort vs Performance</li>
+    <li>Brake Pad Replacement – Step-by-Step DIY</li>
+    <li>EV Charging Myths You Should Stop Believing</li>
+  </ul>
+</section>
+
+<footer>
+  © 2025 TorqueTales • Built for car enthusiasts
+</footer>
+
+<!-- ========================= -->
+<!-- Freshchat Widget Embed -->
+<!-- ========================= -->
+<script src="https://in.fw-cdn.com/32669576/1493145.js" chat="true"></script>
+
+<script>
+  function openChat() {
+    if (window.FreshworksWidget) {
+      window.FreshworksWidget("open");
+    } else {
+      alert("Chat is loading, please try again in a moment.");
+    }
+  }
+</script>
+
+</body>
+</html>
